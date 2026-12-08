@@ -10,7 +10,7 @@
     "conventional-changelog-conventionalcommits": "10.4.1",
     "cz-conventional-changelog": "6.1.1",
     "husky": "9.1.7",
-    "semantic-release": "26.0.1"
+    "semantic-release": "26.0.2"
   },
   "scripts": {
     "postinstall": "husky install",
